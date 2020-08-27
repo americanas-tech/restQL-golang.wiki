@@ -1,1 +1,1 @@
-Docs at [http://docs.restql.b2w.io](http://docs.restql.b2w.io)
+Docs at [https://docs.restql.b2w.io](http://docs.restql.b2w.io)
